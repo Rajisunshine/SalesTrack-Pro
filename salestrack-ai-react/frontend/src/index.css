@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #fff7f2;
+  color: #2b1f24;
+}
+
+.vibrant-sidebar {
+  background: linear-gradient(180deg, #54243f 0%, #873b5d 100%);
+  color: #ffffff;
+}
+
+.nav-active {
+  background: #e66b72;
+  color: #ffffff !important;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(84, 36, 63, 0.28);
+}
+
+/* Warm Cream canvas background across all pages */
+.theme-dashboard,
+.theme-products,
+.theme-customers,
+.theme-orders,
+.theme-inventory,
+.theme-reports,
+.theme-notifications,
+.theme-shop,
+.theme-coupons,
+.theme-expansion {
+  background: #fff7f2;
+}
+
+/* Wine, Rose Pink & Peach Orange accents */
+.grad-wine-rose {
+  background: linear-gradient(135deg, #54243f 0%, #873b5d 100%);
+  color: #ffffff;
+}
+
+.grad-coral-peach {
+  background: linear-gradient(135deg, #e66b72 0%, #f2a36f 100%);
+  color: #ffffff;
+}
+
+.btn-coral {
+  background-color: #e66b72;
+  color: #ffffff;
+  transition: background-color 0.15s ease;
+}
+
+.btn-coral:hover {
+  background-color: #d85a62;
+}
+
+.badge-peach {
+  background-color: #f2a36f;
+  color: #2b1f24;
+}
+
+/* Dark mode support matching Wine/Rose/Peach theme */
+.dark body,
+.dark .theme-dashboard,
+.dark .theme-products,
+.dark .theme-customers,
+.dark .theme-orders,
+.dark .theme-inventory,
+.dark .theme-reports,
+.dark .theme-notifications,
+.dark .theme-shop,
+.dark .theme-coupons,
+.dark .theme-expansion {
+  background: #1c1217;
+  color: #fff7f2;
+}
+
+.dark header {
+  background: rgba(42, 27, 34, 0.95) !important;
+  border-color: rgba(242, 163, 111, 0.25) !important;
+}
+
+.dark .bg-white {
+  background-color: #2a1b22 !important;
+  color: #fff7f2;
+}
+
+.dark .bg-\[\#FFF7F2\] {
+  background-color: #36222b !important;
+  color: #fff7f2;
+}
+
+.dark .text-\[\#2B1F24\],
+.dark .text-\[\#54243F\] {
+  color: #fff7f2 !important;
+}
+
+.dark .text-\[\#6B535D\],
+.dark .text-\[\#873B5D\] {
+  color: #f2a36f !important;
+}
+
+.dark input,
+.dark select {
+  background-color: #36222b !important;
+  color: #fff7f2 !important;
+  border-color: rgba(242, 163, 111, 0.4) !important;
+}
